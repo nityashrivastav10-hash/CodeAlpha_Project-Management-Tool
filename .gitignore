@@ -1,0 +1,8 @@
+data/
+work/
+outputs/
+.agents/
+.codex/
+node_modules/
+.env
+*.log

@@ -1,0 +1,18 @@
+{
+  "name": "collab-project-management-tool",
+  "version": "1.0.0",
+  "description": "A full-stack Trello/Asana-style collaborative project management tool with auth, boards, tasks, comments, notifications, and WebSocket updates.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "project-management",
+    "kanban",
+    "websocket",
+    "auth"
+  ],
+  "author": "NITYA SHRIVASTAV",
+  "license": "MIT"
+}
